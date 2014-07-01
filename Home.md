@@ -9,8 +9,11 @@ Ceci est Projet de STR-gestion créé par :
 * Fuzhyon  
 * Leemur  
 
-moteur utilisé : 
-OGRE (moteur 3D)
+Moteur utilisé : 
+OGRE (moteur 3D)  
+  
+Gui : CEGUI  
+
 
 ###Liens vers les autres pages :  
 
