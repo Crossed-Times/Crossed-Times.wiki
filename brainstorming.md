@@ -59,6 +59,7 @@
  * en multi-joueurs : possibilité de déconnection avec listing des choses à faire + ralentissement léger du jeu ;
  * pings à la LoL ;
  * pareils pour les pouvoirs généraux ;
+ * interractions sous-terrains/eau ? ;
 
 * **Histoire/quêtes :**
  * spawn avec un début (+ ou - important (options)) de ville ; 
