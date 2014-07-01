@@ -66,7 +66,7 @@
  * interactions raciales ;
  * Campagne didacticiel ;
 
-* **Dialogues :**
+* **[Dialogues :](dialogues)**
  * interactions raciales ;
  * Campagne didacticiel ;
 
