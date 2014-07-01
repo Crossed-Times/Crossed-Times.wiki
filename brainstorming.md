@@ -6,7 +6,7 @@
 * **Général :**
  * STR-Gestion ;
 
-* **Moteur :**
+* **[Moteur :](moteur)**
  * Moteur Graphique utilisé : Ogre 3d
  * Moteur Physique : ?
  * divisions des calculs en multi-joueurs et envoi des données ;
@@ -19,7 +19,7 @@
  * sauvegarde ;
  * en multi-joueurs : possibilité de déconnection avec listing des choses à faire + ralentissement léger du jeu ;
 
-* **Gameplay :**  
+* **[Gameplay :](gameplay)**  
  * 8 races + race mercenaires ;
  * ressources à la Civilization ;
  * population influe sur le max unité, et quand des unités meurent, la pop diminue ;
@@ -61,7 +61,7 @@
  * pareils pour les pouvoirs généraux ;
  * interractions sous-terrains/eau ? ;
 
-* **Histoire/quêtes :**
+* **[Histoire/quêtes :](histoire)**
  * spawn avec un début (+ ou - important (options)) de ville ; 
  * interactions raciales ;
  * Campagne didacticiel ;
@@ -70,14 +70,14 @@
  * interactions raciales ;
  * Campagne didacticiel ;
 
-* **Design du niveau :**
+* **[Design du niveau :](leveldesigning)**
  * implantation de maps toroïdales au maximum (taille grosses et moyennes), maps normales pour les petites et les moyennes ;
  * types maps : Earth, ilots, Terre modifié (volcanisme intense, forêt, acide, déserts, ...) ;
  * eruptions volcaniques, pluies de cendres/acide/...(Catastrophes naturelles) ;
  * niveaux terrain : aerien / terrestre / sous-terrain / aquatique ;
  * zones de furtivité (nuages, etc.)
 
-* **Intelligence artificielle :**
+* **[Intelligence artificielle :](IA)**
  * délimitation de ville ?
  * arbre technologique ;
  * niveaux terrain : aerien / terrestre / sous-terrain / aquatique ;
@@ -94,7 +94,7 @@
  * mercenaires pilleurs ;
  * en multi-joueurs : possibilité de déconnection avec listing des choses à faire + ralentissement léger du jeu ;
 
-* **Design du monde :**
+* **[Design du monde :](worlddesigning)**
  * eruptions volcaniques, pluies de cendres/acide/...(Catastrophes naturelles) ;
  * types maps : Earth, ilots, Terre modifié (volcanisme intense, forêt, acide, déserts, ...) ;
  * spawn avec un début (+ ou - important (options)) de ville ; 
@@ -104,7 +104,7 @@
  * zones de furtivité (nuages, etc.)
  * gestion d'années et saisons (influe sur la nourriture/population, etc.) ;
 
-* **Graphisme :**
+* **[Graphisme :](graphisme)**
  * graphisme cartoon ;
  * modelisation 3D -> voir modelisation avec textures appliquées ; 
  * effet de displacement et occlusion et normalité ;
@@ -120,12 +120,12 @@
  * gestion d'années et saisons (influe sur la nourriture/population, etc.) ;
  * vent (lien avec animation nature / avion) ;
 
-* **Son :**
+* **[Son :](son)**
  * possibiltés des dégâts : raté, réussi, critique (avec différents critiques : bonus dégâts, ralentissement, abaissement des jauges, destructions des armes, contrôle) ;
  * pollutions (des eaux, terrestres, aériens) ; 
  * gestion d'années et saisons (influe sur la nourriture/population, etc.) ;
 
-* **Interface :**
+* **[Interface :](interface)**
  * vue générale des constructions/améliorations/produstions actuelles ;
  * modulable ;
  * mini-carte ;
