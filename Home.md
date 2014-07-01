@@ -11,7 +11,6 @@ Ceci est Projet de STR-gestion créé par :
 
 Moteur utilisé : 
 OGRE (moteur 3D)  
-  
 Gui : CEGUI  
 
 
