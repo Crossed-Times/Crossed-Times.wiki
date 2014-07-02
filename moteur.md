@@ -31,4 +31,7 @@ configuration manuelle ajustable, sans touche bloquée.
 ***boutons de positions unités avancés (triangle, ligne, cercle, tortue, charge, etc.) ;***  
 formations des unités, comment gérer les collisions/déplacements groupés/ etc.
 
+***pathfinding ;***  
+adapter la map pour simplifier le pathfinding.
+
 
