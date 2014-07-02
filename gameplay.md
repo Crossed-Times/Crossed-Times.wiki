@@ -44,4 +44,16 @@
  * pareils pour les pouvoirs généraux ;
  * interractions sous-terrains/eau ? ;
 
+***[Les races](races)***  
+à voir à part.
 
+***ressources à la Civilization ;***  
+Pas de "points de ressources" toutes les ressources sont exploitable sans prise d'objectifs : forêt pour le bois, désert/mer pour le sable, large nappe de pétrole, etc.  
+Elle ne sont pas trouvables partout mais prendre le contrôle d'une zone (type : nappe pétrolière) demande beaucoup d'effort et d'armée, c'est donc à double-tranchant. De même, cela évite le rush des points de ressources et permet de rendre efficace l'option "moment de non-rush".
+
+***population influe sur le max unité, et quand des unités meurent, la pop diminue ;***  
+Le nombre maximal d'unité est restreint par la population (du classique). MAIS, les soldats sont partie intégrante de la population, par conséquent, la mort d'un soldat entraîne une chute de la population, donc du nombre maximal d'unité possible. Il faut alors attendre que de nouvelles familles investissent les lieux rendus inoccupés par la mort des soldats. Ce qui amènent des améliorations possible à ce sujet (technologies/infrastructures).  
+Autre idée liée : faire des bâtiments spécialisés militairement/civilement (augmentation du rapport militaire max/population, civils max/population).  
+
+***arbre technologique ;***  
+Des arbres technologiques larges et non-linéaires, obligeant à faire des choix (parfois), spécifiques à chaque race mais avec des similitudes (+ ou - grandes, pour l'espionnage).
