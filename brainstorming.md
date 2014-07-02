@@ -93,6 +93,7 @@
  * formations des civils, changements de spécialité ;
  * mercenaires pilleurs ;
  * en multi-joueurs : possibilité de déconnection avec listing des choses à faire + ralentissement léger du jeu ;
+ * pathfinding ;
 
 * **[Design du monde :](worlddesigning)**
  * eruptions volcaniques, pluies de cendres/acide/...(Catastrophes naturelles) ;
