@@ -127,7 +127,7 @@
  * gestion d'années et saisons (influe sur la nourriture/population, etc.) ;
 
 * **[Interface :](interface)**
- * vue générale des constructions/améliorations/produstions actuelles ;
+ * vue générale des constructions/améliorations/productions actuelles ;
  * modulable ;
  * mini-carte ;
  * affichables : raccourcis, histoire lié à l'objet, gameplay rapide, stats avancés ;
