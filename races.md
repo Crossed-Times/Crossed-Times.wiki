@@ -25,7 +25,7 @@ Plus proches des Bricoleurs, ils se sont fait des ennemis mortels chez les Runal
 ###Les Electroïdes
 
 Ce sont des êtres principalement mécanique, très avancés technologiquement parlant, ils sont capables d'une efficacité surprenante. Ils ont cependant un gros défaut, si ils sont effectivement si puissant, la moindre blessure peu totalement les dérégler, ce qui en fait l'une des races les plus prudente du jeu.  
-Ils n'ont pas d'alliés ou d'ennemis particuliers, mais ont tendances à apprécier les Runalistes.
+Ils n'ont pas d'alliés ou d'ennemis particuliers, mais ont tendances à apprécier les Runalistes et les Islanders.
 
 ###Les Alliés
 
@@ -34,3 +34,20 @@ La diplomatie ? hum... ça varie.
 
 ###Les Bricoleurs
 
+Comme leur nom l'indique, fabrication rapide mais moyennement efficace, ils ont tendances à observer les modèles déjà existant pour en faire une copie plus ou moins réussie.  
+Proches des insectoïdes et des Islanders, ils sont tout juste tolérés ailleurs.
+
+###Les Runalistes
+
+Êtres de glaise, ils ont une connaissance approfondie des 4 éléments de base, ils sont plutôt défensifs qu'offensifs, ils peu nombreux mais bien organisé.  
+Ils s'entendent bien avec les Médiévaux, les Clercs, et les Electroïdes. En revanches, ils haïssent plus que tout les Insectoïdes.
+
+###Les Clercs
+
+Grands prieurs dans l'âme, ils font grandement appels aux forces extérieures qui régissent le monde. Ils forment une communauté forte et pourtant isolée entre elle.  
+Ils s'allient facilement aux Médiévaux, s'intéressent aux Runalistes. Mais, fanatiques, ils maudissent les Alliés, les Electroïdes, et les Islanders, ainsi que les bricoleurs.
+
+###Les Islanders
+
+Les Islanders adorent les technologies de combats et les véhicules, de plus ils aiment bien s'adapter en fonction de l'adversaire, changeant dès lors leur forme. Ils vivent dans de grands îlots flottants.  
+Amis des Electroïdes, des Bricoleurs et des Alliés, ils haïssent les Clercs.
