@@ -92,7 +92,7 @@ La pollution abaisse le taux de nourriture récoltable et apporte des maladies, 
 *Qu'est-ce qui pollue ? à voir...*  
 
 ***gestion d'années et saisons (influe sur la nourriture/population, etc.) ;***  
-On joue de jour de mi-printemps à mi-automne puis de nuit. Un an passe en une minute (?).  
+On joue de jour de mi-printemps à mi-automne puis de nuit. Un an passe en une minute, on joue une saison par minute (an 1 hivers, ans 2 printemps,...) (?).  
 Hivers : beaucoup moins de nourriture, les soldats fatiguent plus vite, les montagnes sont inaccessibles, tempêtes de neiges possibles ;    
 Printemps : dégel des montagnes et risques d'avalanche, nourriture animale accrue, fatigue lente, effet de pollution maximal.  
 Été : beaucoup de nourriture, orages fréquents, sécheresse possible, la régénération de la fatigue est très lente.  
