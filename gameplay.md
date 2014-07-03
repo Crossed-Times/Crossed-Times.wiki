@@ -26,7 +26,7 @@
  * PAS DE NUKE ! (destruction du gameplay), mais sorts similaires moins puissants ;
  * espionnage (vision, graphisme d'info, vol de technologie) ;
  * boutons de positions unités avancés (triangle, ligne, cercle, tortue, charge, torus autour de, etc.) ;
- * choix de gestions des unités dans la formation (options);
+ * choix des placements des unités dans la formation (en options);
  * civils : distingués (ouvriers, fermiers, révolte, etc.) ;
  * formations des civils, changements de spécialité ;
  * ressources utilisées différentes selon les races ;
@@ -35,8 +35,8 @@
  * dégâts non-linéaires ;
  * Moment de non-rush (optionnel) ;
  * prix : l'offre et la demande ;
- * vue générale des constructions/améliorations/productions actuelles ;
- * connaissance du terrain (guide du routard) ;
+ * vue générale des constructions/améliorations/productions actuelles (en interface optionnelle) ;
+ * connaissance du terrain ("guide du routard")(recherche météo, etc.) ;
  * vieillissement des unités/bâtiments ;
  * différents modes de jeux (partage des armées/partage de la race) ;
  * en multi-joueurs : possibilité de déconnection avec listing des choses à faire + ralentissement léger du jeu ;
@@ -87,4 +87,17 @@ Les unités se fatiguent lorsqu'elles font une action (marcher, tirer, gravir un
 ***espionnage (vision, graphisme d'info, vol de technologie) ;***  
 L'espionnage se fait de façon active, si l'on gagne en effet quelques PE passivement, il faut se concentrer dessus si l'on veut en faire quelque chose. L'espionnage permet notamment d'alléger le brouillard de guerre, d'avoir des informations générales sur ces ennemis, et de voler des technologies (vol de PR sur une tech : pas de vol complet). 
 
-***
+***pollutions (des eaux, terrestres, aériens) ;***  
+La pollution abaisse le taux de nourriture récoltable et apporte des maladies, tuant la population, cela amène aussi des pluies acides (zones de dégâts sur le temps), si elle prend trop d'ampleur, elle apporte aussi des catastrophes naturelles.  
+*Qu'est-ce qui pollue ? à voir...*  
+
+***gestion d'années et saisons (influe sur la nourriture/population, etc.) ;***  
+On joue de jour de mi-printemps à mi-automne puis de nuit. Un an passe en une minute (?).  
+Hivers : beaucoup moins de nourriture, les soldats fatiguent plus vite, les montagnes sont inaccessibles, tempêtes de neiges possibles ;    
+Printemps : dégel des montagnes et risques d'avalanche, nourriture animale accrue, fatigue lente, effet de pollution maximal.  
+Été : beaucoup de nourriture, orages fréquents, sécheresse possible, la régénération de la fatigue est très lente.  
+Automne : ralentissement des déplacements en forêt.  
+
+***vieillissement des unités/bâtiments ;***  
+Les unités vieillissent ! Eh oui ! Vous ne pouvez garder éternellement vos unités expérimentés. Au bout de 40 ans, elles prennent leur retraite, et se mettent à enseigner aux jeunes. Les cinq années avant la retraite, elles faiblissent.  
+Les bâtiments aussi vieillissent, ils se cassent alors plus facilement (baisse d'armure, puis de PV). On peut cependant les entretenir.  
