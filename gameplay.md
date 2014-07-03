@@ -94,9 +94,9 @@ La pollution abaisse le taux de nourriture récoltable et apporte des maladies, 
 ***gestion d'années et saisons (influe sur la nourriture/population, etc.) ;***  
 On joue de jour de mi-printemps à mi-automne puis de nuit. Un an passe en une minute, on joue une saison par minute (an 1 hivers, ans 2 printemps,...) (?).  
 Hivers : beaucoup moins de nourriture, les soldats fatiguent plus vite, les montagnes sont inaccessibles, tempêtes de neiges possibles ;    
-Printemps : dégel des montagnes et risques d'avalanche, nourriture animale accrue, fatigue lente, effet de pollution maximal.  
+Printemps : dégel des montagnes et risques d'avalanche, nourriture animale accrue, fatigue lente, effet de pollution maximal, fleuve montant.  
 Été : beaucoup de nourriture, orages fréquents, sécheresse possible, la régénération de la fatigue est très lente.  
-Automne : ralentissement des déplacements en forêt.  
+Automne : ralentissement des déplacements en forêt, fleuve montant.  
 
 ***vieillissement des unités/bâtiments ;***  
 Les unités vieillissent ! Eh oui ! Vous ne pouvez garder éternellement vos unités expérimentés. Au bout de 40 ans, elles prennent leur retraite, et se mettent à enseigner aux jeunes. Les cinq années avant la retraite, elles faiblissent.  
