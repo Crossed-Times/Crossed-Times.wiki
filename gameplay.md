@@ -19,7 +19,7 @@
  * unités de différent types ;
  * chance de toucher : raté, réussi, critique (avec différents critiques : bonus dégâts, ralentissement, abaissement des jauges, destructions des armes, contrôle) ;
  * jauge de fatigue (influe sur chance de toucher) ;
- * camp ravitailleur ;
+ * camps de ravitaillement ;
  * Campagne didacticiel ;
  * raccourcis libres (options) ;
  * zones de furtivité (nuages, etc.)
@@ -77,5 +77,14 @@ Les fermiers reçoivent un gain passif d'xp (moyen), et un gain actif lors de la
 
 ***interactions raciales ;***  
 Ces interactions peuvent être n'importe quoi, mais concentrons nous ici sur le gameplay. Une interaction peut être simplement des bonus accordés à tel type d'unité face à une autre. De même, les technologies ne sont pas les mêmes selon les races, certaines sont similaires, d'autres totalement différentes, et d'autres encore répondent à une technologie particulière. 
+
+***gameplay lié à la race ;***  
+à voir avec les races (courbes de puissances, type de jeu, etc.).  
+
+***jauge de fatigue (influe sur chance de toucher) ;***  
+Les unités se fatiguent lorsqu'elles font une action (marcher, tirer, gravir une montagne, etc.). Heureusement, elles peuvent aussi se reposer : en ne faisant rien (ajout d'un bouton pour booster le repos ?). La fatigue influe sur les chances de toucher, la vitesse de déplacement, et la vitesse d'attaque de l'unité, selon l'unité elle influe aussi sur ces dégâts. 
+
+***espionnage (vision, graphisme d'info, vol de technologie) ;***  
+L'espionnage se fait de façon active, si l'on gagne en effet quelques PE passivement, il faut se concentrer dessus si l'on veut en faire quelque chose. L'espionnage permet notamment d'alléger le brouillard de guerre, d'avoir des informations générales sur ces ennemis, et de voler des technologies (vol de PR sur une tech : pas de vol complet). 
 
 ***
