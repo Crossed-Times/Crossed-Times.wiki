@@ -15,6 +15,8 @@
  * sauvegarde ;
  * en multi-joueurs : possibilité de déconnection avec listing des choses à faire + ralentissement léger du jeu ;
 
+***
+
 ###Plus en détail  
 
 ***divisions des calculs en multi-joueurs et envoi des données ;***  
