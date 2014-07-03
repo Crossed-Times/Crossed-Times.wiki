@@ -66,4 +66,16 @@ On a un stock de base pour chaque ressource, pour l'augmenter il faut des entrep
 ***routes commerciales réelles (besoin de marchands) ;***  
 Créer des routes commerciales, c'est cool, avoir des marchants, c'est encore mieux ! Et ce sont eux qui transportent les marchandises, il faut donc les protéger d'éventuelles attaques. Ce système permet à la fois de complexifier le gameplay et permettre aux joueurs en retard de piller les ressources adverses par ce biais. Les marchands permettent l'acheminement des marchandises d'un entrepôt à un autre, à un camp de ravitaillement, à des commerces. Ils commercent en interne et en externe (par rapport à la race/nation). Les routes commerciales sont obligatoires pour de longs acheminements.  
 
+***unité : système d'xp ;***  
+Les unités reçoivent un gain passif d'xp (faible), et un gain actif d'xp lorsqu'elles infligent des dégâts, reçoivent des dégâts, tuent une unité.  
+L'expérience de l'unité lui permet alors de monter ses stats et de se personnaliser. Un panneau de spécialisation des différents types d'unités permet de spécialiser automatiquement les unités lors du passage de niveau.  
+
+***ingénieur : système d'xp (en construction : +rapide, +solide, etc. (selon la tech sélectionnée)) ;***  
+Les ouvriers reçoivent aussi des xp en passif (faible) et en actif, concernant l'actif il augmente l'xp lors de l'achèvement d'un bâtiment, de la rénovation/entretien d'un bâtiment, en général : lié à l'utilisation de ressources.  
+Les fermiers reçoivent un gain passif d'xp (moyen), et un gain actif lors de la récolte.  
+*à continuer avec d'autres types d'unités civiles.*  
+
+***interactions raciales ;***  
+Ces interactions peuvent être n'importe quoi, mais concentrons nous ici sur le gameplay. Une interaction peut être simplement des bonus accordés à tel type d'unité face à une autre. De même, les technologies ne sont pas les mêmes selon les races, certaines sont similaires, d'autres totalement différentes, et d'autres encore répondent à une technologie particulière. 
+
 ***
