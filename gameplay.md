@@ -57,3 +57,11 @@ Autre idée liée : faire des bâtiments spécialisés militairement/civilement 
 
 ***arbre technologique ;***  
 Des arbres technologiques larges et non-linéaires, obligeant à faire des choix (parfois), spécifiques à chaque race mais avec des similitudes (+ ou - grandes, pour l'espionnage).
+
+***ressource entreposé, destruction des ressources avec la destruction de l'entrepôt.***  
+On a un stock de base pour chaque ressource, pour l'augmenter il faut des entrepôts, et les entrepôts ont un stockage maximal, lorsqu'il est plein les ouvriers doivent choisir un autre entrepôt pour stocker leur ressource. De même la destruction d'un entrepôt entraîne une perte immédiate d'une partie de son stock, puis une perte graduelle des ressources qu'il contenait si elles ne sont pas utilisés/transportés ailleurs.
+
+***routes commerciales réelles (besoin de marchands) ;***  
+Créer des routes commerciales, c'est cool, avoir des marchants, c'est encore mieux ! Et ce sont eux qui transportent les marchandises, il faut donc les protéger d'éventuelles attaques. Ce système permet à la fois de complexifier le gameplay et permettre aux joueurs en retard de piller les ressources adverses par ce biais. Les marchands permettent l'acheminement des marchandises d'un entrepôt à un autre, à un camp de ravitaillement, à des commerces. Ils commercent en interne et en externe (par rapport à la race/nation). Les routes commerciales sont obligatoires pour de longs acheminements.  
+
+***
