@@ -44,6 +44,8 @@
  * pareils pour les pouvoirs généraux ;
  * interractions sous-terrains/eau ? ;
 
+***
+
 ***[Les races](races)***  
 à voir à part.
 
