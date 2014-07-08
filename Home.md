@@ -9,10 +9,10 @@ Ceci est Projet de STR-gestion créé par :
 * Fuzhyon  
 * Leemur  
 
-Moteur utilisé : 
-OGRE (moteur 3D)  
+Moteurs utilisés : 
+Graphic : OGRE  
 Gui : CEGUI  
-
+Son : Fmod  
 
 ###Liens vers les autres pages :  
 
