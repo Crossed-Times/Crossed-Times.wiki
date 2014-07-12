@@ -136,4 +136,5 @@
  * sélections des unités/bâtiments/autres en raccourcis;
  * création de groupes (options) ;
  * en multi-joueurs : possibilité de déconnection avec listing des choses à faire + ralentissement léger du jeu ;
+ * une interface graphique par race plus une ou deux générales, avec possibilité de choisir l'interface que l'on veut.
 
