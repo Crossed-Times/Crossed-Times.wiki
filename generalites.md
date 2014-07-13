@@ -29,7 +29,7 @@
  * merveille du monde (construire un super bâtiment extrêmement cher)
  * meilleur producteur (atteindre X ressources avec une différence de Y% par rapport à l'ennemi)
  * attaquant contre défenseur : 
-  * attaquants : atteindre la zone ciblé
-  * attaquants : assassinat sans perte (assassinat + garder au moins une base et X soldats)
-  * défenseurs : déroute (destruction + réduire l'armée à X unités)
-  * défenseurs : résister X temps.
+    * attaquants : atteindre la zone ciblé
+    * attaquants : assassinat sans perte (assassinat + garder au moins une base et X soldats)
+    * défenseurs : déroute (destruction + réduire l'armée à X unités)
+    * défenseurs : résister X temps.
