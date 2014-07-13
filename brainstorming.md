@@ -3,7 +3,7 @@
 [Page d'accueil](Home)
 
 
-* **Général :**
+* **[Généralités :](generalites)**
  * STR-Gestion ;
  * Dropbox : https://www.dropbox.com/sh/c2091gi6vrrfabb/AACyCEOryEEvI3HxqAxo-VLfa ;  
 
