@@ -21,4 +21,8 @@ C'est une recherche portant sur les améliorations de combat direct de l'unité 
 
 ####Méthodologie :  
 
-Ce sont des recherches rapides et peu coûteuses, elles influent sur l'utilitaire de l'unité et la gestion de groupe. Ce sont des recherches utiles une fois suffisamment nombreux. Elles se font directement depuis les centres concernés et apporte un bonus immédiats à tous les soldats concernés.
+Ce sont des recherches rapides et peu coûteuses, elles influent sur l'utilitaire de l'unité et la gestion de groupe. Ce sont des recherches utiles une fois suffisamment nombreux. Elles se font directement depuis les centres concernés et apporte un bonus immédiats à tous les soldats concernés.  
+* en RcR :  
+  bla  
+* en escarmouche :  
+  bla
