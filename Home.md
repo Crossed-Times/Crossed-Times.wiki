@@ -8,6 +8,7 @@ Ceci est Projet de STR-gestion créé par :
 * Oxidire  
 * Fuzhyon  
 * Leemur  
+* Valkur  
 
 Moteurs utilisés :   
 * Graphique : OGRE  
