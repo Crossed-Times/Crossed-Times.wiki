@@ -17,4 +17,7 @@ Il existe 15 ressources différentes :
 * La monnaie (tous) ;  
 * La population (tous).  
 
-Chaque exploite un certains nombre de ces ressources.
+Chaque race exploite un certains nombre de ces ressources.  
+Les ressources peuvent être directement exploitable sur le terrain, ou fabriqué dans des bâtiments spéciaux.  
+A l'état naturel, on les trouve en grande quantité sur de vastes zones tel qu'une forêt par exemple.  
+Il n'existe pas de ressource "capturable".  
