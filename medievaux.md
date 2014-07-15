@@ -42,16 +42,16 @@ Ils sont au nombre de 3 :
 ***Les mages :***  
 
 On en distingue 4 types :  
-* alchimiste ;  
-* magicien ;  
-* sorcier ;  
-* archimage ;  
+* alchimiste : Ce sont des mages à dégâts hybride, leurs sorts influe surtout sur le terrain.  
+* magicien : Mages de combats, ils disposent de quelques sorts offensifs et défensifs.  
+* sorcier : Peu puissant seuls, ils sont de terribles adversaires via leurs sorts d'affaiblissement.  
+* archimage : Unité de commandement de mages, ils s'intègrent à groupe de mages. Ils possèdent dans leur sac quelques puissants tours de magie.  
 
 ***Les dragons :***  
 
 Il existe 2 types de dragons :  
-* dragon ;  
-* dragonnier ;  
+* dragon : Unité mythique des Médiévaux, elle est capable de voler, tuer, détruire, et enflammer des zones entières. Un dragon est particulièrement dur à tuer car très résistant, cependant ses capacités offensives, bien que puissantes, sont difficiles à exploiter pleinement (uni-cible, donc beaucoup de dégâts inutiles).  
+* dragonnier : Un escadron de dragonnier est très frustrant à affronter, ils volent dans les airs, sont rapides et efficaces, c'est une unité de harcèlement d'exception.  
 
 ***Les civils :***  
 
