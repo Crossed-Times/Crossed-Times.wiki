@@ -12,7 +12,7 @@ Elles sont divisés en 6 grandes catégories :
 * dragons ;  
 * civils ;  
 
-***L'infanterie : ***  
+***L'infanterie :***  
 
 Elle est composée de 6 unités différentes :  
 * épéiste ;  
@@ -22,7 +22,7 @@ Elle est composée de 6 unités différentes :
 * commandant ;  
 * soldat avec masse ;  
 
-***La cavalerie : ***  
+***La cavalerie :***  
 
 Elle est composée de 4 unités différentes :  
 * archer monté ;  
@@ -30,14 +30,14 @@ Elle est composée de 4 unités différentes :
 * seigneur ;  
 * cavalerie légère ;  
 
-***Les engins de siège : ***  
+***Les engins de siège :***  
 
 Ils sont au nombre de 3 :  
 * catapulte ;  
 * bélier ;  
 * baliste ;  
 
-***Les mages : ***  
+***Les mages :***  
 
 On en distingue 4 types :  
 * alchimiste ;  
@@ -45,13 +45,13 @@ On en distingue 4 types :
 * sorcier ;  
 * archimage ;  
 
-***Les dragons : ***  
+***Les dragons :***  
 
 Il existe 2 types de dragons :  
 * dragon ;  
 * dragonnier ;  
 
-***Les civils : ***  
+***Les civils :***  
 
 Ils sont divisés en 4 :  
 * ouvrier ;  
