@@ -1,1 +1,8 @@
-[Les races](races)
+##Les Alliés
+
+[Les races](races)  
+
+###Les unités  
+
+Elles sont divisés en X catégories :  
+* infanterie ;  
