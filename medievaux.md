@@ -4,13 +4,14 @@
 
 ###Les unités  
 
-Elles sont divisés en 6 grandes catégories :  
+Elles sont divisés en 7 grandes catégories :  
 * infanterie ;   
 * cavalerie ; 
 * engins de siège ;  
 * mages ;  
 * dragons ;  
 * civils ;  
+* bateaux.  
 
 Les unités des Médiévaux ont pour faculté particulière de pouvoir fusionner des groupes pour former une armée
 
@@ -55,10 +56,16 @@ Il existe 2 types de dragons :
 
 ***Les civils :***  
 
-Ils sont divisés en 4 :  
+Ils sont divisés en 5 :  
 * ouvrier ;  
 * fermier ;  
 * manants ;  
-* anarchiste ;  
+* anarchiste ;
+* marchants/caravelles ;  
 
+***Les bateaux :***  
 
+Les navires sont aux nombre de 3 :  
+* Galion ;  
+* Drakkar ;  
+* Galère ;  
