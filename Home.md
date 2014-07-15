@@ -28,4 +28,7 @@ De nombreux jeux commerciaux utilisent FMOD ; parmi les plus connus : Starcraft 
 
 ###Liens vers les autres pages :  
 
-[Brainstorming](brainstorming)
+[Brainstorming](brainstorming)  
+[Les races](races)  
+[Les ressources](ressources)  
+
