@@ -27,17 +27,17 @@ Elle est composée de 6 unités différentes :
 ***La cavalerie :***  
 
 Elle est composée de 4 unités différentes :  
-* archer monté ;  
-* chevalier ;  
-* seigneur ;  
-* cavalerie légère ;  
+* archer monté : Moins précis que les archers de bases lorsqu'ils sont montés, ils vont beaucoup plus vite, ce qui en fait une unité de soutien très appréciable.  
+* chevalier : Unité blindé, ils sont envoyé pour annihiler sans risque de petites troupes.  
+* seigneur : Unité de commandement de cavalerie, il s'intègre dans un groupe, il est particulièrement efficace contre les unités de cavalerie et de corps à corps.  
+* cavalerie légère : Elle est peu coûteuse et très rapide, c'est l'unité la plus utilisé si l'on veut compter sur le nombre plus que sur la force. Elle possède une force de charge très impressionnante.  
 
 ***Les engins de siège :***  
 
 Ils sont au nombre de 3 :  
-* catapulte ;  
-* bélier ;  
-* baliste ;  
+* catapulte : Unité de démolition par excellence, elle possède une portée immense et peut viser les airs. De plus, la zone d'impact est mortelle pour une unité normale.  
+* bélier : Là encore une unité de démolition, mais cette fois au corps à corps, elle est cependant beaucoup plus efficace contre certains bâtiments spéciaux.  
+* baliste : Le seul engin de siège spécialisé dans le massacre humain, elle est capable d'empaler deux unités simultanément en plus de posséder une grande portée de tir. Elle est aussi capable de viser les airs.  
 
 ***Les mages :***  
 
