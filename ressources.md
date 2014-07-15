@@ -1,0 +1,20 @@
+##Les ressources
+
+Il existe 15 ressources différentes :  
+* La nourriture (m/in/a/b/r/c/is) ;  
+* La pierre (m/in?/é/a/b?/r/c/is) ;  
+* Le métal (m/é/a/b/r?/c/is) ;  
+* Le bois (m/in/a?/b/r?/c) ;  
+* La terre (m/in/a?/b/r/is?) ;  
+* L'électricité (é/a/b?/is) ;  
+* Le sable (m?/in?/é/a/b?/r?/c?/is) ;  
+* L'eau? (m?/i?/é?/a?/b?/r/c?/is?) ;  
+* Le feu? (r) ;  
+* L'air? (r) ;  
+* Le pétrole (é/a/b/is) ;  
+* Le plastique (é/a/b/is) ;  
+* La faveur divine (m?/r?/c) ;  
+* La monnaie (tous) ;  
+* La population (tous).  
+
+Chaque exploite un certains nombre de ces ressources.
