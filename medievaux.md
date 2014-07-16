@@ -65,7 +65,7 @@ Ils sont divisés en 5 :
 
 ***Les bateaux :***  
 
-Les navires sont aux nombre de 3 :  
+Les navires sont aux nombre de 4 :  
 * Galion ;  
 * Drakkar ;  
 * Dromon ;  
