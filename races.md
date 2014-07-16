@@ -30,35 +30,40 @@ Leur identité est construite par une gestion maximale des sous-terrains, une te
 
 Ce sont des êtres principalement mécanique, très avancés technologiquement parlant, ils sont capables d'une efficacité surprenante. Ils ont cependant un gros défaut, si ils sont effectivement si puissant, la moindre blessure peu totalement les dérégler, ce qui en fait l'une des races les plus prudente du jeu.  
 Ils n'ont pas d'alliés ou d'ennemis particuliers, mais ont tendances à apprécier les Runalistes et les Islanders.  
-**Force et identité :** 
+**Force et identité :** Les Electroïdes possèdent un début et une fin de jeu raisonnable, leur force se fait en milieu de partie via leurs technologies.  
+
 
 ###Les Alliés
 
 En gros, les humains comme vous et nous aujourd'hui.  
 La diplomatie ? hum... ça varie.  
-**Force et identité :** 
+**Force et identité :** Les alliés ont une ligne de force stable, moyen dans tous les temps de jeu, ils doivent connaître les courbes de puissance des adversaires pour attaquer ou se défendre.  
+
 
 ###Les Bricoleurs
 
 Comme leur nom l'indique, fabrication rapide mais moyennement efficace, ils ont tendances à observer les modèles déjà existant pour en faire une copie plus ou moins réussie.  
 Proches des insectoïdes et des Islanders, ils sont tout juste tolérés ailleurs.  
-**Force et identité :** 
+**Force et identité :** disposant d'un fort début/milieu de jeu ils s'affaiblissent vers la fin, mais rattrape leur retard via l'espionnage.  
+
 
 ###Les Runalistes
 
 Êtres de glaise, ils ont une connaissance approfondie des 4 éléments de base, ils sont plutôt défensifs qu'offensifs, ils peu nombreux mais bien organisé.  
 Ils s'entendent bien avec les Médiévaux, les Clercs, et les Electroïdes. En revanches, ils haïssent plus que tout les Insectoïdes.  
-**Force et identité :** 
+**Force et identité :** Très faible en début de jeu ils peinent à s'étendre, cependant le temps ne leur fait pas défaut puisqu'il s'agit d'une des meilleure race en fin de jeu via les nombreuses amélioration dont ils disposent.  
+
 
 ###Les Clercs
 
 Grands prieurs dans l'âme, ils font grandement appels aux forces extérieures qui régissent le monde. Ils forment une communauté forte et pourtant isolée entre elle.  
 Ils s'allient facilement aux Médiévaux, s'intéressent aux Runalistes. Mais, fanatiques, ils maudissent les Alliés, les Electroïdes, et les Islanders, ainsi que les bricoleurs.  
-**Force et identité :** 
+**Force et identité :** Les clercs suivent un schéma de tortue par excellence, en effet il s'agit de la plus faible race en début de jeu, mais elle devient la plus forte en fin de jeu via leurs pouvoirs.  
+
 
 ###Les Islanders
 
 Les Islanders adorent les technologies de combats et les véhicules, de plus ils aiment bien s'adapter en fonction de l'adversaire, changeant dès lors leur forme. Ils vivent dans de grands îlots flottants.  
 Amis des Electroïdes, des Bricoleurs et des Alliés, ils haïssent les Clercs.  
-**Force et identité :** 
+**Force et identité :** Les islanders possèdent une courbe à peu près stable qui augmente un peu vers le début/milieu de jeu, et qui s'affaiblit en fin de jeu, leur force se fait via les options de leurs unités.  
 
