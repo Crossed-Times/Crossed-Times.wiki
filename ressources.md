@@ -1,9 +1,9 @@
 ##Les ressources
 
 Il existe 15 ressources différentes :  
-* La nourriture (m/in/a/b/r/c/is) ;  
+* La nourriture (m/in/a/b/r/c/is)(Une seule forme de ressources(végétaux et animaux confondus) ou plusieurs(les plantations rapportent plus à certaines races et moins à d'autres) ;  
 * La pierre (m/in?/é/a/b?/r/c/is) ;  
-* Le métal (m/é/a/b/r?/c/is) ;  
+* Le métal (m/é/a/b/r?/c/is)(Sans passage par la transformation) ;  
 * Le bois (m/in/a?/b/r?/c) ;  
 * La terre (m/in/a?/b/r/is?) ;  
 * L'électricité (é/a/b?/is) ;  
