@@ -31,7 +31,7 @@ Leur identité est construite par une gestion maximale des sous-terrains, une te
 Ce sont des êtres principalement mécanique, très avancés technologiquement parlant, ils sont capables d'une efficacité surprenante. Ils ont cependant un gros défaut, si ils sont effectivement si puissant, la moindre blessure peu totalement les dérégler, ce qui en fait l'une des races les plus prudente du jeu.  
 Ils n'ont pas d'alliés ou d'ennemis particuliers, mais ont tendances à apprécier les Runalistes et les Islanders.  
 **Force et identité :** Les Electroïdes possèdent un début et une fin de jeu raisonnable, leur force se fait en milieu de partie via leurs technologies.  
-
+Leur identité se construit par leur arbre technologie, la construction d'un réseau électronique (pour faire fonctionner les choses), l'autodestruction des unités, les illusions.
 
 ###Les Alliés
 
