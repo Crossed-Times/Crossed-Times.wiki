@@ -14,7 +14,7 @@ Il existe 15 ressources différentes :
 * Le pétrole (é/a/b/is) ;  
 * Le plastique (é/a/b/is) ;  
 * La faveur divine (m?/r?/c) ;  
-* La monnaie (tous) ;  
+* La monnaie (tous) ;  (Monnaie différente en fonction des races)
 * La population (tous).  
 
 Chaque race exploite un certains nombre de ces ressources.  
