@@ -38,7 +38,7 @@
  * unités de différent types ;
  * chance de toucher : raté, réussi, critique (avec différents critiques : bonus dégâts, ralentissement, abaissement des jauges, destructions des armes, contrôle) ;
  * jauge de fatigue (influe sur chance de toucher) ;
- * camp ravitailleur ;
+ * camp ravitailleur + améliorations selon les besoins;
  * Campagne didacticiel ;
  * raccourcis libres (options) ;
  * zones de furtivité (nuages, etc.)
