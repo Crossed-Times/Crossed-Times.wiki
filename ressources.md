@@ -1,9 +1,9 @@
 ##Les ressources
 
 Il existe 15 ressources différentes :  
-* La nourriture (m/in/a/b/r/c/is)(Une seule forme de ressources(végétaux et animaux confondus) ou plusieurs(les plantations rapportent plus à certaines races et moins à d'autres)) ;  
+* La nourriture (m/in/a/b/r/c/is)(Une seule forme de ressources(végétaux et animaux confondus) ou plusieurs(les plantations rapportent plus à certaines races et moins à d'autres)?) ;  
 * La pierre (m/in?/é/a/b?/r/c/is) ;  
-* Le métal (m/é/a/b/r?/c/is)(Sans passage par la transformation) ;  
+* Le métal (m/é/a/b/r?/c/is)(Sans passage par la transformation?) ;  
 * Le bois (m/in/a?/b/r?/c) ;  
 * La terre (m/in/a?/b/r/is?) ;  
 * L'électricité (é/a/b?/is) ;  
@@ -11,9 +11,9 @@ Il existe 15 ressources différentes :
 * L'eau? (m?/i?/é?/a?/b?/r/c?/is?) ;  
 * Le feu? (r) ;  
 * L'air? (r) ;  
-* Le pétrole (é/a/b/is) ;  
-* Le plastique (é/a/b/is) ;  
-* La faveur divine (m?/r?/c) ;  
+* Le pétrole (é/a/b/is)(extraction marine , terrestre et souterraine?) ;  
+* Le plastique (é/a/b/is)(en rapport avec le pétrole?) ;  
+* La faveur divine (m?/r?/c)(divers dieu pour toutes les races avec possibilités de polythéisme ou dieu unique?) ;  
 * La monnaie (tous)(Monnaie différente en fonction des races ?) ;
 * La population (tous).  
 
