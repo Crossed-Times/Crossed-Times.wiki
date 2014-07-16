@@ -15,12 +15,15 @@ Faisons un petit résumé de chacune des races :
 ###Les Médiévaux  
 
 Les Médiévaux sont, comme leur nom l'indique, des hommes du moyen-âge, mais d'un moyen-âge bien spécial, celui des légendes ! La magie ? Ils connaissent. Les dragons ? Ils connaissent aussi. Les armes à feu ? euh... non... Je ne sais pas de quoi vous parlez...  
-Ils ont une dent contre les Insectoïdes, qui ont tendances à détruire leurs récoltes. De même, ils plus proches des Runalistes et des Clercs, qui partagent une vision du monde approchée.
+Ils ont une dent contre les Insectoïdes, qui ont tendances à détruire leurs récoltes. De même, ils plus proches des Runalistes et des Clercs, qui partagent une vision du monde approchée.  
+**Force et identité :** Une race faible au début, qui prend de la force avec le temps. Une race défensive au début, elle cherche la défense de ses remparts. Avec la découverte de la magie, elle peut se permettre de placer ses premières attaques massives.  
+L'identité des médiévaux se construit avec le besoin de ressources de construction importante en début de partie, la gestion archers/CàC/cavalerie (toujours au début), les ordres de formations particulièrement élaborés, le soutien des mages qui permettent pendant un cour laps de temps d'augmenter fortement la puissance de l'armée, le harcèlement aérien des dragonniers.
 
 ###Les Insectoïdes
 
 Eux viennent d'une planète où l'évolution à été différente. En effet, les Insectoïdes possèdent beaucoup de caractères communs avec nos ancêtres, à quelques différences près : ils sont plus gros, plus dangereux, et plus intelligents. Ils sont particulièrement néfastes, et ils ont tendances à se promener partout, et en groupe !  
 Plus proches des Bricoleurs, ils se sont fait des ennemis mortels chez les Runalistes et les Médiévaux.
+**Force et identité :** 
 
 ###Les Electroïdes
 
