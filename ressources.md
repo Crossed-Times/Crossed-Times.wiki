@@ -21,3 +21,13 @@ Chaque race exploite un certains nombre de ces ressources.
 Les ressources peuvent être directement exploitable sur le terrain, ou fabriqué dans des bâtiments spéciaux.  
 A l'état naturel, on les trouve en grande quantité sur de vastes zones tel qu'une forêt par exemple.  
 Il n'existe pas de ressource "capturable".  
+
+**Lexique pour les races :** 
+Les Médiévaux(m) ;
+Les Insectoïdes(in) ;
+Les Electroïdes(é) ;
+Les Alliés(a) ;
+Les Bricoleurs(b) ;
+Les Runalistes(r) ;
+Les Clercs(c) ;
+Les Islanders(is) ;
