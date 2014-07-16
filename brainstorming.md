@@ -31,6 +31,7 @@
  * routes commerciales réelles (besoin de marchands) ;
  * unité : système d'xp ;
  * ingénieur : système d'xp (en construction : +rapide, +solide, etc. (selon la tech sélectionnée)) ;
+ * bâtiments : système d'xp
  * différents types de dégâts/armures ; 
  * interactions raciales ;
  * gameplay lié à la race ;
