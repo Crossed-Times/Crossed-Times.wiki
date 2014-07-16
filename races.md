@@ -24,7 +24,7 @@ L'identité des médiévaux se construit avec le besoin de ressources de constru
 Eux viennent d'une planète où l'évolution à été différente. En effet, les Insectoïdes possèdent beaucoup de caractères communs avec nos ancêtres, à quelques différences près : ils sont plus gros, plus dangereux, et plus intelligents. Ils sont particulièrement néfastes, et ils ont tendances à se promener partout, et en groupe !  
 Plus proches des Bricoleurs, ils se sont fait des ennemis mortels chez les Runalistes et les Médiévaux.  
 **Force et identité :** Très puissants en début de partie, ils s'affaiblissent rapidement par rapport aux autres races. Ils doivent donc profiter au maximum de leur avantage de puissance initiale pour attaquer rapidement ou s'étendre plus vite que l'éclair.  
-Leur identité est construite par une gestion maximale des sous-terrains, une technologie quasiment inexistante, un harcèlement sans fin, la gestion des colonies/solitaires, les pacificateurs.  
+Leur identité est construite par une gestion maximale des sous-terrains, une technologie quasiment inexistante, une production massive, un harcèlement sans fin, la gestion des colonies/solitaires, les pacificateurs.  
 
 ###Les Electroïdes
 
@@ -38,14 +38,14 @@ Ils n'ont pas d'alliés ou d'ennemis particuliers, mais ont tendances à appréc
 En gros, les humains comme vous et nous aujourd'hui.  
 La diplomatie ? hum... ça varie.  
 **Force et identité :** Les alliés ont une ligne de force stable, moyen dans tous les temps de jeu, ils doivent connaître les courbes de puissance des adversaires pour attaquer ou se défendre.  
-
+Leur identité se construit par la gestion terre/air/eau, leurs attaques frontales en début de jeu, puis un jeu défensif et bombardier en fin de jeu via leurs bâtiments et leur gestion air/eau.  
 
 ###Les Bricoleurs
 
 Comme leur nom l'indique, fabrication rapide mais moyennement efficace, ils ont tendances à observer les modèles déjà existant pour en faire une copie plus ou moins réussie.  
 Proches des insectoïdes et des Islanders, ils sont tout juste tolérés ailleurs.  
 **Force et identité :** disposant d'un fort début/milieu de jeu ils s'affaiblissent vers la fin, mais rattrape leur retard via l'espionnage.  
-
+Leur identité se construit par le biais de leurs fortes interactions raciales, leur espionnage très performant, la production à bas coût, les pièges.
 
 ###Les Runalistes
 
