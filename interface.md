@@ -19,5 +19,5 @@
 **islanders :** mélange entre alliés et électroïdes, interface de type intérieur d'un robot/mécha.
 
 **générales :**  
-* lié au théme du temps et de l'espace ?
+* lié au thème du temps et de l'espace ?
 
