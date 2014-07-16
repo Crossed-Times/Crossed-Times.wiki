@@ -61,11 +61,13 @@ Ils sont divisés en 5 :
 * fermier ;  
 * manants ;  
 * anarchiste ;
-* marchants/caravelles ;  
+* marchants ;  
 
 ***Les bateaux :***  
 
 Les navires sont aux nombre de 3 :  
 * Galion ;  
 * Drakkar ;  
-* Galère ;  
+* Dromon ;  
+* Gabare ;  
+
