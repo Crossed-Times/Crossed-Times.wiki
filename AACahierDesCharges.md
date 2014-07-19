@@ -10,6 +10,7 @@ choses à faire dans l'ordre :
 * Coder les premières classes/fonctions qui vont être utiles (unité/attaquer/cibler/se déplacer/etc.) ;  
 * Créer le moteur physique ;  
 * Créer les races dans leur ensemble ;  
+* Créer le menu général ;  
 * Créer l'interface ;  
 * Créer une première carte ; 
 * Faire les premiers graphismes ; 
