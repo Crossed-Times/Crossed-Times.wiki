@@ -28,7 +28,9 @@ choses à faire dans l'ordre :
 * Faire les didacticiels de chaque race et les didacticiels généraux ;  
 * Faire la musique ;  
 * Portabilité du jeu.  
-Manque-t-il quelque chose ? Si oui, alors le rajouter sous cette phrase, on le classera après.
+Manque-t-il quelque chose ? Si oui, alors le rajouter sous cette phrase, on le classera après.  
+
+==========
 
 * Avancer les idées techniques sur les races (unités>bâtiments>technologies>interactions) => Glawal (en cours).  
 * Avancer les idées scénaristiques sur les races (histoire>?) => Glawal (en cours).  
