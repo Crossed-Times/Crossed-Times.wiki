@@ -6,7 +6,7 @@ On ordonne ensuite les travaux à faire : que faire en premier, et qui le fait.
 On informe de l'état d'avancement de chaque travail.  
 
 choses à faire dans l'ordre :  
-* Apprendre à se servir des logiciels qui vont être utilisés et savoir coder en C++ (tout le monde) ;  
+* Apprendre à se servir des logiciels qui vont être utilisés et savoir coder en C++ ;  
 * Coder les premières classes/fonctions qui vont être utiles (unité/attaquer/cibler/se déplacer/etc.) ;  
 * Créer le moteur physique ;  
 * Créer les races dans leur ensemble ;  
@@ -26,7 +26,7 @@ choses à faire dans l'ordre :
 * Continuer l'équilibrage ; 
 * Coder les campagnes de chaque race ;  
 * Faire les didacticiels de chaque race et les didacticiels généraux ;  
-* Faire la musique ; 
+* Faire la musique ;  
 * Portabilité du jeu.  
 Manque-t-il quelque chose ? Si oui, alors le rajouter sous cette phrase, on le classera après.
 
