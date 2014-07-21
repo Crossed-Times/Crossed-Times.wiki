@@ -16,17 +16,30 @@ Les unités des Insectoïdes se divisent en 4 catégories :
 
 On en distingue X types :  
 * blattes (+maritime, -aérien) ;  
-* 
+* punaises (+maritime) ;  
+* guêpes ;  
+* moustiques ;  
 
 ***Les solitaires :***  
 
 Ils sont au nombre de X :  
 * libellules ;  
 * mante (religieuse) ;  
-* 
+* pacificateur ; 
+* lucanes ou scarabées (au choix) ;  
+* araignées ;  
+* scorpions ;  
+* multiconbattuere (boss) ;  
 
 ***Les parasites :***  
 
 Ils existent en X forment différentes :  
 * termites ;  
-* 
+* criquets ; 
+* mouches ;  
+
+***Les travailleurs :***
+
+Il en existe X :  
+* fourmis ouvrières ;  
+* abeilles ;  
