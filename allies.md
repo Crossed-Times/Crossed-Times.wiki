@@ -25,19 +25,19 @@ Elle est composé de 7 unités :
 ***Les véhicules :***
 
 Ils au nombre de 5 :  
-* fourgonnette-mitrailleuse ;  
-* tank ;  
-* artillerie lourde ;  
-* camion de transport ;  
-* scout ;  
+* fourgonnette-mitrailleuse : unité anti-infanterie par excellence, elle dispose d'une vitesse de déplacement et un tir haute fréquence quasiment illimité.  
+* tank : unité de destruction tout-terrain, il est très résistant, cependant il est aussi assez lent.  
+* artillerie lourde : très efficace face à de l'aérien, elle est aussi une machine de destruction polyvalente.  
+* camion de transport : transport rapide et efficace, il peut déposer un grand nombre d'unités.  
+* scout : extrêmement mobile et peu puissant, il sert d'éclaireur.  
 
 ***L'aviation :***
 
 Elle se compose 4 unités différentes :  
-* bombardier-torpilleur ;  
-* chasseur antiaérien;  
-* avion-espion ;  
-* hélicoptère ;  
+* bombardier-torpilleur : comme son nom l'indique, c'est une unité qui fera la différence face aux unités maritimes et terrestre.  
+* chasseur antiaérien : cette unité détruit rapidement l'aérien ennemi.  
+* avion-espion : furtif, l'avion espion dispose aussi d'une place de transport pour les espions.  
+* hélicoptère : l'hélicoptère est rapide au décollage, maniable, et dispose d'une puissante mitrailleuse et quelques missiles, ce qui en fait unité de soutien et d'escarmouche très appréciable.  
 
 ***Le maritime :***
 
