@@ -11,6 +11,7 @@ Les unités des Electroïdes se divisent en X catégories :
 
 ***Les électro-dépendants :***  
 
+* transport foudroyeur (une espèce de wagon ouvert avec une arme électrique) ;  
 * 
 
 ***Les électro-indépendants :***  
