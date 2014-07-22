@@ -8,31 +8,30 @@ On en distingue X types :
 * mythique ;  
 * naval ;  
 * moines (civils) ;  
+En religion monobon/monomal/polybon/polymal.
 
 ***Les miliciens :***
 
 Il sont au nombre de X :  
-* croisé de contact ou ...(trouver un autre nom pour rester totalement laïc) ;  
-* templier ;  
-* inquisiteur (distance et CàC) ;  
-* garde religieuse ;
-* croisé de visée ;  
+* croisé de contact/enrôlé griffeur/phalange/matraqueur ;  
+* templier/templier noir/servant divin/servant titanesque ;  
+* justicier/inquisiteur(distance et CàC)/honorable/corrupteur ;  
+* garde religieuse(en 4 versions graphiques) ;
+* croisé de visée/enrôlé planteur(de couteau)/archer long/arbalétrier ;  
 * 
 
 ***Les élus :***  
 
 On en distingue X types :  
-* apôtre ;  
-* chevalier de la vie/chevalier de la mort ;  
-* illuminé/possédé ;  
-* 
+* apôtre/ambitieux/demi-dieux(de...)/monstre(de...) ;  
+* chevalier de la vie/chevalier de la mort/rien/rien ;  
+* illuminé/possédé/rien/rein ;  
 
 ***Les mythiques :***
 
 Il en existe X :  
-* ange/démon (+aérien) ;  
-* prophète (boss) ;  
-* 
+* ange/démon/pégase/griffon (+aérien) ;  
+* (boss)prophète/prophète noir/dieu(au choix)/titan(au choix) ;  
 
 ***Les unités Navales :***  
 
