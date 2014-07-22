@@ -17,7 +17,7 @@ Moteurs utilisés :
 
 logiciels utilisés : 
 * blender ;  
-* LMMS ou/et OpenOctave ou/et MuseScore ; 
+* LMMS ou/et OpenOctave (utilisation sûre, gratuit, libre et open source, accepte l'utilisation commerciale) ou/et MuseScore ; 
 
 Ogre et Cegui sous licence MIT :  
 > Si vous ne voyez pas d'objections à ce que votre code soit potentiellement utilisé dans les logiciels propriétaires, utilisez une licence MIT/X ou dérivées. Il s'agit de la plus simple de plusieurs licences minimalistes qui n'apporte pas grand chose de plus que la mention du copyright (sans restriction du droit de copie) et la spécification explicite que le produit est utilisé sans garantie d'aucune sorte. Voir la section intitulée « The MIT / X Window System License » pour plus de détail.  
