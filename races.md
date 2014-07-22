@@ -59,7 +59,7 @@ Ils s'entendent bien avec les Médiévaux, les Clercs, et les Electroïdes. En r
 Grands prieurs dans l'âme, ils font grandement appels aux forces extérieures qui régissent le monde. Ils forment une communauté forte et pourtant isolée entre elle.  
 Ils s'allient facilement aux Médiévaux, s'intéressent aux Runalistes. Mais, fanatiques, ils maudissent les Alliés, les Electroïdes, et les Islanders, ainsi que les bricoleurs.  
 **Force et identité :** Les clercs suivent un schéma de tortue par excellence, en effet il s'agit de la plus faible race en début de jeu, mais elle devient la plus forte en fin de jeu via leurs pouvoirs.  
-
+Leur identité se fait fait via leurs choix religieux et leurs pouvoirs, les unités puissantes protèges les autres, ou, à l'inverse elles sont purement destructrices, ou encore équilibrés, le choix est vaste.
 
 ###Les Islanders
 
