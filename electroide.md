@@ -16,7 +16,7 @@ Les unités des Electroïdes se divisent en X catégories :
 
 ***Les électro-indépendants :***  
 
-* 
+* boule de foudre ;
 
 ***Les électro-producteurs :***  
 
