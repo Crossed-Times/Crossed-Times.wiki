@@ -12,12 +12,19 @@ Elles sont divisées en X catégories :
 ***Les méchas de combat :***  
 
 Il en existe X :  
-* 
+* méchassassin ;  
+* mitrailleuse/pompe ;  
+* lance-flame/roquette ;  
+* méchaguerrier ;  
 
 ***Les méchas-morphes :***
 
 Il y en a X :  
-* 
+* turbo-voiture/cogneur/rouleur-crabe-tireur ;  
+* bouclier-grappin/canon-abri aérien/transporteur ;  
+* serpent-sniper/tentacule fouet-serpent/boule ;  
+* chauve-souris/vampire/insecte sauteur avec des pinces/crocs ;  
+* requin/crabe-bombe/ours-lance flamme ; 
 
 ***Les méchas aériens :***
 
