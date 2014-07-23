@@ -29,15 +29,20 @@ Il y en a X :
 ***Les méchas aériens :***
 
 Ils sont au nombre de X :  
-* 
+* drones de combat ;  
+* îlot ultime (boss) ;  
+* avion de chasse muni de missiles téléguidés ;  
+* porte-drones mitrailleur ;  
 
 ***Les méchas navires :***
 
 On en distingue X : 
-* 
+* bateau à turbine et canons ;  
+* sous-marin baleine à crocs ;  
 
 ***Les ingénieurs :***  
 
 On en trouve X types :  
-* 
+* technicien ;  
+* récolteur ;  
 
