@@ -13,25 +13,43 @@ Elles sont divisés en X catégories :
 ***L'infanterie :***
 
 Elle se divise X parties :  
-* 
+* double-gun ;  
+* infanterie légère ;  
+* lance-mines ;  
 
 ***Le terrorisme :***
 
 Il comprends X unités : 
-* 
+* kamikaze (suicide) ;  
+* bombardier ;  
+* artificier ;  
+* résistant (furtif)(pièges) ;  
 
 ***Les véhicules :***  
 
 Il en existe X :  
-* 
+* camionnette de transport ;  
+* oeil roulant (tanky) ;  
+* mini-tank à mitrailleuse ;  
+* lance-bombe ;  
 
 ***L'aviation :***  
 
 On y trouve X différentes unités :  
-* 
+* hélico-triple-hélice mitrailleur ;  
+* fusée bombardier-torpilleur ;  
 
 ***Le maritime :***
 
 Il y en a X types :  
-* 
+* vaisseau pirate ;  
+* croiseur-retapé ;  
+* cuirassé-retapé ;  
+* navire à trappes (pièges) ;  
+
+***Les civils :***
+
+Il en existe X :  
+* mendiant ;  
+* bricoleur ;  
 
