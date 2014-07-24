@@ -9,6 +9,7 @@ Il y a 8 races :
  * [Les Runalistes](runalistes) ;  
  * [Les Clercs](clercs) ;  
  * [Les Islanders](islanders) ;  
+Et les [Mercenaires](mercenaires).
 
 Faisons un petit résumé de chacune des races : 
 
