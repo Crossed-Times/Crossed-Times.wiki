@@ -23,7 +23,7 @@ Il y en a X :
 * turbo-voiture/cogneur/rouleur-crabe-tireur ;  
 * bouclier-grappin/canon-abri aérien/transporteur ;  
 * serpent-sniper/tentacule fouet-serpent/boule ;  
-* chauve-souris/vampire/insecte sauteur avec des pinces/crocs ;  
+* chauve-souris/vampire/insecte sauteur avec des pinces-crocs ;  
 * requin/crabe-bombe/ours-lance flamme ; 
 
 ***Les méchas aériens :***
