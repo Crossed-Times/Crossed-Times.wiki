@@ -21,7 +21,7 @@ Elle se divise X parties :
 
 Il comprends X unités : 
 * kamikaze (suicide) ;  
-* bombardier ;  
+* grenadier ;  
 * artificier ;  
 * résistant (furtif)(pièges) ;  
 
