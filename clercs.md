@@ -45,3 +45,27 @@ Elles sont X :
 Il y en a X :  
 * prêtre ;  
 * moine ;  
+
+###Religions :  
+
+***polybon :***  
+
+X dieux :  
+* mer
+* ciel et justice
+* amour et foyer
+* guerre et chasse
+* commerce et fêtes
+* artisan
+* gardien des morts
+
+***polymal :***
+
+X dieux :  
+* guerre et vengeance
+* mort et douleur
+* artisan et travail
+* terre
+* temps
+* mer
+* ciel
