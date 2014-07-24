@@ -18,7 +18,7 @@ Elle est composé de 7 unités :
 * sniper : unité d'assassinat très longue distance, ils sont fragiles mais ont tendance à être hors de portée et de one-shot la cible, bien qu'ils soient assez lent.  
 * mitraillette : une unité fiable, haute cadence de tir, portée moyenne, elles sont utile dans tous les schémas.  
 * fusil à pompe : une unité qui possède une forte pénétration et de bon dégât, elle sèmera un carnage chez les plus solides adversaires.  
-* agent d'infiltration : unité furtive, elle est armée jusqu'au dents et sert pour tout type de mission spéciale.  
+* agent d'infiltration (boss) : unité furtive, elle est armée jusqu'au dents et sert pour tout type de mission spéciale.  
 * général : unité de commandement, elle reste plutôt en retrait pour superviser, mais est capable de se défendre en cas d'attaque, elle améliore l'IA et les stats de tous les alliés dans une certaine zone.  
 * bouclier antiémeute : Le plus gros tank d'infanterie, il capable grâce à son bouclier de résister à des tirs bien supérieur à la moyenne, mais attention, ce dernier se casse.  
 
