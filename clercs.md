@@ -36,7 +36,9 @@ Il en existe X :
 ***Les unités Navales :***  
 
 Elles sont X :  
-* 
+* galère ;  
+* trirème ;  
+* caravelle ;  
 
 ***Les moines :***
 
