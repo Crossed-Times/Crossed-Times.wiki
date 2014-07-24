@@ -30,6 +30,7 @@ Il comprends X unités :
 Il en existe X :  
 * camionnette de transport ;  
 * oeil roulant (tanky) ;  
+* boule de combat ;  
 * mini-tank à mitrailleuse ;  
 * lance-bombe ;  
 
