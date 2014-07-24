@@ -54,15 +54,6 @@ Il existe 2 types de dragons :
 * dragon : Unité mythique des Médiévaux, elle est capable de voler, tuer, détruire, et enflammer des zones entières. Un dragon est particulièrement dur à tuer car très résistant, cependant ses capacités offensives, bien que puissantes, sont difficiles à exploiter pleinement (uni-cible, donc beaucoup de dégâts inutiles).  
 * dragonnier : Un escadron de dragonnier est très frustrant à affronter, ils volent dans les airs, sont rapides et efficaces, c'est une unité de harcèlement d'exception.  
 
-***Les civils :***  
-
-Ils sont divisés en 5 :  
-* ouvrier ;  
-* fermier ;  
-* manants ;  
-* anarchiste ;
-* marchants ;  
-
 ***Les bateaux :***  
 
 Les navires sont aux nombre de 4 :  
@@ -70,4 +61,12 @@ Les navires sont aux nombre de 4 :
 * Drakkar ;  
 * Dromon ;  
 * Gabare ;  
+
+***Les civils :***  
+
+Ils sont divisés en 4 :  
+* ouvrier ;  
+* fermier ;  
+* anarchiste ;
+* marchants ;  
 
