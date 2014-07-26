@@ -11,6 +11,8 @@ Il y a 8 races :
  * [Les Islanders](islanders) ;  
 Et les [Mercenaires](mercenaires).
 
+Chaque races possèdent les unités civiles suivantes : marchant, espion.
+
 Faisons un petit résumé de chacune des races : 
 
 ###Les Médiévaux  
