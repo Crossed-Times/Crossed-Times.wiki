@@ -7,9 +7,9 @@ On informe de l'état d'avancement de chaque travail.
 
 choses à faire dans l'ordre :  
 * Apprendre à se servir des logiciels qui vont être utilisés et savoir coder en C++ ;  
+* Créer les races dans leur ensemble ;
 * Coder les premières classes/fonctions qui vont être utiles (unité/attaquer/cibler/se déplacer/etc.) ;  
-* Créer le moteur physique ;  
-* Créer les races dans leur ensemble ;  
+* Créer le moteur physique ;    
 * Créer le menu général ;  
 * Créer l'interface ;  
 * Créer une première carte ; 
