@@ -109,6 +109,6 @@ liste bordélique :
 
 **épéiste :** homme muni d'une épée à un main et d'un petit bouclier rond, vêtu de bottes en cuir, de cotte de mailles et sans casque, il est plutôt gris (sans écussons etc.).
 
-**Hallebardier :** homme en armure intégrale et muni d'hallebardes (hache à long manche (ici 2,20 pour un homme de 1,80, avec (ce manche)[http://images-00.delcampe-static.net/img_large/auction/000/159/862/859_001.jpg]).
+**Hallebardier :** homme en armure intégrale et muni d'hallebardes (hache à long manche (ici 2,20 pour un homme de 1,80, avec (ce manche)[http://images-00.delcampe-static.net/img_large/auction/000/159/862/859_001.jpg] ).
 
 **archer :** 
