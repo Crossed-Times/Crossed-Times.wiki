@@ -70,3 +70,35 @@ Ils sont divisés en 4 :
 * anarchiste ;
 * marchants ;  
 
+###Les Bâtiments : 
+
+liste bordélique :  
+* rempart
+* portes
+* champs/fermes
+* carrière ?
+* mine ?
+* maison de bûcheron ?
+* grenier ?
+* entrepôt
+* entrepôt temporaire
+* poterie ?
+* monastère/temple
+* puit ?
+* place marchande
+* tribunal
+* banque centrale
+* tour de guet
+* donjon (base ?)
+* place forte (base ?)
+* caserne
+* écurie
+* atelier
+* académie magique
+* grotte mythique
+* village/maisons
+* laboratoire alchimique
+* bibliothèque
+* camps
+* centre de commandement
+* 
