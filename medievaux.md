@@ -101,4 +101,6 @@ liste bordélique :
 * bibliothèque
 * camps
 * centre de commandement
+* égouts ?
+* catacombes ?
 * 
