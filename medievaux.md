@@ -57,10 +57,10 @@ Il existe 2 types de dragons :
 ***Les bateaux :***  
 
 Les navires sont aux nombre de 4 :  
-* Galion ;  
-* Drakkar ;  
-* Dromon ;  
-* Gabare ;  
+* Galion : bateaux militaire pouvant transporter des unités, plus solide et moins flexible, nécessite des barques pour l'acheminement des unités en bas fonds, armé de canons.  
+* Drakkar : bateaux militaire pouvant transporter des unités, rapide et flexible, utile pour l'abordage.  
+* Dromon : bateaux militaire pouvant transporter quelques unités, très rapide, muni de catapultes et de lance-flamme.  
+* Gabare : transport de marchandise, fleuve et mer.  
 
 ***Les civils :***  
 
