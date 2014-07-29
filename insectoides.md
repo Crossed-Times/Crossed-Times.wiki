@@ -23,11 +23,11 @@ On en distingue X types :
 ***Les solitaires :***  
 
 Ils sont au nombre de X :  
-* libellules ;  
-* mante (religieuse) ;  
-* pacificateur ; 
-* lucanes ou scarabées (au choix) ;  
-* araignées ;  
+* libellules : très mobiles, elles font office de transport très restreint et peuvent détruire les véhicules assez rapidement. 
+* mante (religieuse)(-aérien) : ces longues pattes avant lui permettent de transpercer l'armure la plus solide qu'on lui oppose, elle est cependant assez lente.  
+* pacificateur : Unité de soutien, elle crée des groupes d'unités et améliore leurs performances.  
+* lucanes ou scarabées (au choix)(-aérien) : destructeur, ces cornes lui facilite la tâche, autant face aux unités qu'aux bâtiments.  
+* araignées : utile à tout type de tâche, elle profite un maximum de l'effet de surprise, via un effet de peur et un saut moyenne portée en cas de besoin, elle peut de même emmailloter l'unité adverse pour se soigner et poser des toiles.   
 * scorpions ;  
 * multiconbattuere (boss) ;  
 
