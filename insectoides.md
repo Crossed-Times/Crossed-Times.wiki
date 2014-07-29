@@ -43,3 +43,11 @@ Ils existent en X forment différentes :
 Il en existe X :  
 * fourmis ouvrières ;  
 * abeilles ;  
+
+###Représentation graphique
+
+####thème graphique
+
+Pour les bâtiments, une majorité d'entre eux sont sous-terrain et forme simplement des espaces creux (type caverne ou autres), en surface les bâtiments doivent garder un style non-travaillé, assez simple, qu'ils soient en terre ou en pierre.
+
+
