@@ -11,10 +11,10 @@ Les unités des Electroïdes se divisent en X catégories :
 
 ***Les électro-dépendants :***  
 
-* transport foudroyeur (une espèce de wagon ouvert avec une arme électrique) ;  
-* tour de défense mobile (en Y versions) ;  
-* canon-laser ;  
-* drone ;  
+* transport foudroyeur (une espèce de wagon ouvert avec une arme électrique) : transport très rapide disposant de plus d'une défense à étourdissement.  
+* tour de défense mobile (en Y versions) : Une tour de défense qui allie solidité, puissance et mobilité pour une défense toujours plus performante puisqu'elle se diversifie en plus de ses qualités cités ci-dessus.  
+* canon-laser : Toujours dans le thème des unités défensives, ce canon-laser possède une portée appréciable et un tir en continu ciblant une unité mais faisant ses dégât sur toute la zone.  
+* drone : élément peu coûteux, les drones sont la dernière ligne de défense, malheureusement ils ne sont pas très puissants et servent plutôt à achever les unités blessées.  
 
 ***Les électro-indépendants :***  
 
