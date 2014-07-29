@@ -15,8 +15,8 @@ Les unités des Insectoïdes se divisent en 4 catégories :
 ***Les colonies :***  
 
 On en distingue X types :  
-* blattes (+maritime, -aérien) ;  
-* punaises (+maritime) ;  
+* blattes (+maritime, -aérien) : Les blattes sont un bon choix si l'ennemi utilise beaucoup d'unités amphibies, mais aussi pour empêcher en tout début de jeu la construction navale, en effet elles broient facilement tout type de choses, sur terre ou en mer. 
+* punaises (+maritime) : très efficaces face à l'infanterie adverse, elles ont une capacité de régénération lorsqu'elles attaquent, elles en plus capable d'étourdir un nombre conséquent d'unités adverses grâce à leur projections malodorantes.  
 * guêpes ;  
 * moustiques ;  
 
