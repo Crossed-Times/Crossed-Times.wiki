@@ -42,10 +42,10 @@ Elle se compose 4 unités différentes :
 ***Le maritime :***
 
 Il se divise en 4 :  
-* sous-marin ;  
-* transporteur ;  
-* croiseur ;  
-* cuirassé ;  
+* sous-marin : anti-maritime par excellence, il surprend ses adversaire par sa furtivité et les détruit à coup de torpilles, il peut aussi stocker un missile stratégique pour attaquer les côtes.  
+* transporteur : unité de transport disposant de quelques armes pour se défendre.  
+* croiseur : Bateau de combat, il peut attaquer tout type d'unité avec efficacité, il est de plus relativement mobile et suffisamment blindé pour résister à de petites attaques.  
+* cuirassé : bateau de combat, il dispose d'une artillerie très puissante, de même pour son blindage, il est en revanche assez lent, et ne dispose pas de la diversité de combat des croiseurs.  
 
 ***Les civils :***
 
