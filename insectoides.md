@@ -26,17 +26,17 @@ Ils sont au nombre de X :
 * libellules : très mobiles, elles font office de transport très restreint et peuvent détruire les véhicules assez rapidement. 
 * mante (religieuse)(-aérien) : ces longues pattes avant lui permettent de transpercer l'armure la plus solide qu'on lui oppose, elle est cependant assez lente.  
 * pacificateur : Unité de soutien, elle crée des groupes d'unités et améliore leurs performances.  
-* lucanes ou scarabées (au choix)(-aérien) : destructeur, ces cornes lui facilite la tâche, autant face aux unités qu'aux bâtiments.  
+* lucanes ou scarabées (au choix)(-aérien) : destructeur, ces cornes lui facilite la tâche, autant face aux unités qu'aux bâtiments, il dispose de plus d'une carapace solide.  
 * araignées : utile à tout type de tâche, elle profite un maximum de l'effet de surprise, via un effet de peur et un saut moyenne portée en cas de besoin, elle peut de même emmailloter l'unité adverse pour se soigner et poser des toiles.   
-* scorpions ;  
-* multiconbattuere (boss) ;  
+* scorpions : assez rapide, il fait office de tank tout en étant particulièrement efficace en duel, il est donc l'une des meilleure unité d'escarmouche du jeu.  
+* multiconbattuere (boss) : Le boss le moins puissant du jeu, mais qui a la possibilité d'être présent 5 fois simultanément, il est démuni face aux bâtiments, mais dispose d'un fort kit d'assassinat, il est cependant assez fragile.  
 
 ***Les parasites :***  
 
 Ils existent en X forment différentes :  
-* termites ;  
-* criquets ; 
-* mouches ;  
+* termites : difficiles à tuer car très nombreuses mais très fragile, il faudra user des dégât de zone, elles sont quasiment inutiles en combats, mais apprécient très fortement de détruire les bâtiments adverses.  
+* criquets : très efficace pour détruire les récoltes adverses, ils sont de plus relativement efficaces en combat, ce qui leur permet de percer les défense adverses pour atteindre leur but.  
+* mouches : pas très productives en combat, ne disposant que d'un endormissement, elles prennent leur sens face à la population adverse, en effet elle amène des maladies, et sa mobilité lui permet d'assassiner les civils adverses, elles disposent du même schéma défensif que les termites.  
 
 ***Les travailleurs :***
 
