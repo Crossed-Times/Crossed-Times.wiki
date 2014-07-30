@@ -35,10 +35,10 @@ Les unités des Electroïdes se divisent en X catégories :
 
 ***Les bioniques :***
 
-* électroplasma (bombe) ;  
-* arachnoguide (boss)(bombe) ;  
-* serpent-bionique (bombe) ;  
-* rat-bionique (bombe) ; 
+* électroplasma (bombe) :  ces unités disposent de deux phases de combat, le mode normal, en mode normal cette unité chauffe et décharge toute ses électrons sur l'ennemi, une fois vidé de son plasma, il passe en mode de désintégration, il doit alors s'approcher des ennemis avant son explosion, il peut encore être rechargé s'il possède plus de 50% de sa charge électrique.  
+* arachnoguide (boss)(bombe) : Cette araignée robotique géante (sans tête) est une machine de guerre, blindée, huit pattes pour combattre et se déplacer, une artillerie d'une puissance incomparable, elle est une terreur pour toute unité terrestre, et les unités aériennes et maritimes, bien que relativement tranquilles, doivent à tout prix éviter cette artillerie, dispose de la bombe intégrée.  
+* serpent-bionique (bombe) : cette unité peut se déplacer dans les fonds marin mais ne dispose d'aucune force maritime, sa petite taille le camoufle, il est donc un excellent piège pour l'infanterie adverse, qu'il empoisonne violemment. Dispose de la bombe intégrée.  
+* rat-bionique (bombe) : un rat gros un cochon, il se déplace très rapidement et devient de ce fait une unité de soutien appréciable, il a de plus un gros bonus face aux civils.  
 
 ***Les mecanos :***
 
