@@ -18,10 +18,10 @@ Les unités des Electroïdes se divisent en X catégories :
 
 ***Les électro-indépendants :***  
 
-* boule de foudre (énergie=vie, suicidaire) ;  
-* bouclio-dépendant (énergie=vie)(tanky(bouclier énergétique))(à la archonte(SC2)) ; 
-* tensiodague (bombe intégrée) ;  
-* hologramme ;  
+* boule de foudre (énergie=vie, suicidaire) : une unité extrêmement rapide, qui tue son adversaire instantanément au détriment de sa propre vie, mais si celle-ci survit, elle peut se recharger à la base pour récupérer toute sa puissance.  
+* bouclio-dépendant (énergie=vie)(tanky(bouclier énergétique))(à la archonte(SC2)) : Cette unité dispose d'un bouclier énergétique performant, en revanche celui-ci prend sa force dans l'énergie vitale de l'unité elle-même, elle est particulièrement efficace en escarmouche rapide. De plus elle se recharge assez facilement.  
+* tensiodague (bombe intégrée) : unité de combat au corps à corps, elle excelle dans l'assassinat, elle a en effet la capacité de bondir sur sa cible pour la tailler en pièce et dispose du système de la bombe intégré.  
+* hologramme : unité invulnérable, elle ne peut être détruite qu'en détruisant le bâtiment qui l'a créée, il sert donc d'explorateur et sème la pagaille chez l'adversaire avec ses quelques dégâts.   
 * tireur-laser ;  
 * colpusvolare ;  
 * navire laseriseur ;  
