@@ -28,11 +28,11 @@ Il comprends X unités :
 ***Les véhicules :***  
 
 Il en existe X :  
-* camionnette de transport ;  
-* oeil roulant (tanky) ;  
-* boule de combat (boss) ;  
-* mini-tank à mitrailleuse ;  
-* lance-bombe ;  
+* camionnette de transport : véhicule très rapide transportant un grand nombre d'unité.  
+* oeil roulant (tanky) : armée d'un canon et en forme de sphère blindée, il excelle lorsqu'il s'agit de détruire une tourelle de défense.  
+* boule de combat (boss) : pouvant cibler plusieurs unités simultanément et possédant de nombreux gadgets, il peut se jeter dans la mêlée pour maximiser ses dégâts, il possède de plus un blindage similaire à l'oeil roulant.  
+* mini-tank à mitrailleuse : rapide, possédant à la fois une artillerie et deux mitrailleuses, il peut s'attaquer aux véhicules comme à l'infanterie.  
+* lance-bombe : à l'inverse des lance-mines ce véhicule est principalement offensif, il dispose d'une grosse portée et inflige des dégâts de zone.  
 
 ***L'aviation :***  
 
