@@ -22,13 +22,13 @@ Les unités des Electroïdes se divisent en X catégories :
 * bouclio-dépendant (énergie=vie)(tanky(bouclier énergétique))(à la archonte(SC2)) : Cette unité dispose d'un bouclier énergétique performant, en revanche celui-ci prend sa force dans l'énergie vitale de l'unité elle-même, elle est particulièrement efficace en escarmouche rapide. De plus elle se recharge assez facilement.  
 * tensiodague (bombe intégrée) : unité de combat au corps à corps, elle excelle dans l'assassinat, elle a en effet la capacité de bondir sur sa cible pour la tailler en pièce et dispose du système de la bombe intégré.  
 * hologramme : unité invulnérable, elle ne peut être détruite qu'en détruisant le bâtiment qui l'a créée, il sert donc d'explorateur et sème la pagaille chez l'adversaire avec ses quelques dégâts, il sert de leurre.   
-* tireur-laser ;  
-* colpusvolare ;  
-* navire laseriseur ;  
+* tireur-laser : tireur moyenne portée à haute cadence de tir, efficace en groupe, elle est l'unité de base des électroïdes.  
+* colpusvolare : Un engin volant qui donne des coups puissants, il ne cible en revanche que l'aérien, c'est un excellent duelliste.  
+* navire laseriseur : un navire de combat anti-terrestre, il n'est en effet pas très efficace en haute mer, il est cependant rapide et très maniable.  
 
 ***Les électro-producteurs :***  
 
-* solisvolare (bombe);  
+* solisvolare (bombe) : Le solisvolare se charge au soleil pour débloquer un tir spécial anti-maritime, il dispose de bombes pour arroser le sol et des mitrailleuses perforantes pour se défendre des unités isolés qui l'attaque, il dispose de plus de la technologie de la bombe intégrée.  
 * véhicule-nucléaire (suicidaire ou lanceur ?)(bombe) ;  
 * navire-décharge (suicidaire)(anti-amphibie)(sous-marin) ;  
 * chargeur-mobile ;  
