@@ -37,16 +37,16 @@ Il en existe X :
 ***L'aviation :***  
 
 On y trouve X différentes unités :  
-* hélico-triple-hélice mitrailleur ;  
-* fusée bombardier-torpilleur ;  
+* hélico-triple-hélice mitrailleur : unité anti-blindage très mobile, il peut s'occuper de n'importe quelle unité, qu'elle soit maritime aérienne ou terrestre, aucune n'est à l'abri d'un escadron destructeur.  
+* fusée bombardier-torpilleur : extrêmement rapide mais peu maniable, elle profite de sa vitesse pour percer les lignes adverse et attaquer l'arrière.  
 
 ***Le maritime :***
 
 Il y en a X types :  
-* vaisseau pirate ;  
-* croiseur-retapé ;  
-* cuirassé-retapé ;  
-* navire à trappes (pièges) ;  
+* vaisseau pirate : navire d'accrochage, il attaque les navires ennemis et récupère une partie de ses ressources de construction.  
+* croiseur-retapé : navire mobile et polyvalent, assez fragile cependant.  
+* cuirassé-retapé : très solide, puissant, mais peu mobile.  
+* navire à trappes (pièges) : poseur de mines de profondeur qui peut infliger de gros dégâts, il n'est cependant pas très combatif.  
 
 ***Les civils :***
 
