@@ -24,14 +24,14 @@ Les unités des Electroïdes se divisent en X catégories :
 * hologramme : unité invulnérable, elle ne peut être détruite qu'en détruisant le bâtiment qui l'a créée, il sert donc d'explorateur et sème la pagaille chez l'adversaire avec ses quelques dégâts, il sert de leurre.   
 * tireur-laser : tireur moyenne portée à haute cadence de tir, efficace en groupe, elle est l'unité de base des électroïdes.  
 * colpusvolare : Un engin volant qui donne des coups puissants, il ne cible en revanche que l'aérien, c'est un excellent duelliste.  
-* navire laseriseur : un navire de combat anti-terrestre, il n'est en effet pas très efficace en haute mer, il est cependant rapide et très maniable.  
+* navire laseriseur : un navire de combat anti-terrestre, il n'est en effet pas très efficace en haute mer bien qu'il puisse cependant abattre un navire isolé, il est cependant rapide et très maniable.  
 
 ***Les électro-producteurs :***  
 
 * solisvolare (bombe) : Le solisvolare se charge au soleil pour débloquer un tir spécial anti-maritime, il dispose de bombes pour arroser le sol et des mitrailleuses perforantes pour se défendre des unités isolés qui l'attaque, il dispose de plus de la technologie de la bombe intégrée.  
-* véhicule-nucléaire (suicidaire ou lanceur ?)(bombe) ;  
-* navire-décharge (suicidaire)(anti-amphibie)(sous-marin) ;  
-* chargeur-mobile ;  
+* véhicule-nucléaire (suicidaire)(bombe) : véhicule solide, assez lent, il est le centre de destruction des électroïdes, il doit cependant atteindre la zone ciblée et nécessite de ce fait beaucoup de soutien, il dispose de la technologie bombe-intégrée qui activera même en cas de mort la bombe nucléaire, à manier donc avec des pincettes.  
+* navire-décharge (anti-amphibie)(sous-marin) : Cette unité lance des décharges électriques dans la mer dès que sa jauge électrique est pleine, ces décharges se propage sur un rayon agréable et sont particulièrement efficaces faces aux unités amphibie. un possède en plus des torpilles pour s'attaquer à n'importe quel navire adverse.  
+* chargeur-mobile : cette unité sert à amener des electro-dépendant hors des circuits électroniques construits, cependant sa charge est limitée et il n'est pas très rapide.  
 
 ***Les bioniques :***
 
