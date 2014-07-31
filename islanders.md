@@ -29,16 +29,16 @@ Il y en a X :
 ***Les méchas aériens :***
 
 Ils sont au nombre de X :  
-* drones de combat ;  
-* îlot ultime (boss) ;  
-* avion de chasse muni de missiles téléguidés ;  
-* porte-drones mitrailleur ;  
+* drones de combat : petits drones volant, très fragiles mais peu coûteux, ils infligent de bons dégâts s'ils sont assez nombreux.  
+* îlot ultime (boss) : solide, aérien, et cumulant de gros dégâts, cette unité, bien que coûteuse, sera la fin de vos adversaires, en effet l'aérien ne lui pose pas de problème, de même que le maritime, l'îlot ultime ne craint que les unités de destructions pouvant attaquer les airs, autant dire peu d'unités.  
+* avion de chasse muni de missiles téléguidés : efficace s'il faut à tout prix éliminer une unité en particulier, avec leur mobilité et leurs missiles téléguidés, leur cible ne survivra pas.  
+* porte-drones mitrailleur : quoi de mieux pour protéger vos drone qu'un vaisseau solide et maniable ? Le porte-drone peut se défendre avec ses mitrailleuses et sortir ses drones lorsqu'il faut attaquer.  
 
 ***Les méchas navires :***
 
 On en distingue X : 
-* bateau à turbine et canons ;  
-* sous-marin baleine à crocs ;  
+* bateau à turbine et canons : un bateau sans grosse qualité mais sans gros défauts, il sert à attaquer du maritime autant que du terrestre.  
+* sous-marin baleine à crocs : Un bateau seul est la proie idéale de cette unité, en effet la destruction immédiate d'un navire est sa spécialité,. Furtif, il s'approche rapidement et croque son ennemi.  
 
 ***Les ingénieurs :***  
 
