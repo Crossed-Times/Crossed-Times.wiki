@@ -12,10 +12,10 @@ Elles sont divisées en X catégories :
 ***Les méchas de combat :***  
 
 Il en existe X :  
-* méchassassin ;  
-* mitrailleuse/pompe ;  
-* lance-flame/roquette ;  
-* méchaguerrier ;  
+* méchassassin : très fragile mais disposant de gros dégâts et d'une furtivité, il doit néanmoins s'approcher au corps à corps pour assassiner sa cible.  
+* mitrailleuse/pompe : avec ses deux états de combats, cette unité peut combattre n'importe qui à condition de bien choisir sa forme.  
+* lance-flame/roquette : une forme longue portée pour harceler et forme courte portée en cas d'approche trop importante, cette unité est un véritable fléau pour l'infanterie et pour les véhicules lents.  
+* méchaguerrier : une unité solide qui dispose de plus de dégâts honorable, sa plus grande difficulté est d'approcher l'ennemi.  
 
 ***Les méchas-morphes :***
 
