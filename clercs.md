@@ -16,9 +16,8 @@ Il sont au nombre de X :
 * croisé de contact/enrôlé griffeur/phalange/matraqueur ;  
 * templier/templier noir/servant divin/servant titanesque ;  
 * justicier/inquisiteur(distance et CàC)/honorable/corrupteur ;  
-* garde religieuse(en 4 versions graphiques) ;
+* garde religieuse(en 4 versions) ;  
 * croisé de visée/enrôlé planteur(de couteau)/archer long/arbalétrier ;  
-* 
 
 ***Les élus :***  
 
