@@ -36,6 +36,7 @@ Manque-t-il quelque chose ? Si oui, alors le rajouter sous cette phrase, on le c
 
 Etat d'avancement actuel : 
 
+* Mise en oeuvre d'un système de base de donnée => Kailas (en cours).
 * Avancer les idées techniques sur les races (unités>bâtiments>technologies>interactions) => Glawal (en cours).  
 * Avancer les idées scénaristiques sur les races (histoire>?) => Glawal (en cours).  
 * Créer les classes : races, bâtiment, personnage, etc. => ?  
