@@ -33,3 +33,7 @@ Les Bricoleurs(b) ;
 Les Runalistes(r) ;
 Les Clercs(c) ;
 Les Islanders(is) ;
+
+###Les ressources et les civils :  
+
+Est-ce qu'à chaque ressource on a un récolteur spécialisé, ou chaque civil peut tout récolter ? (à nuances près).
