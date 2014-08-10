@@ -107,6 +107,7 @@ liste bordélique :
 
 ###représentation graphique :  
 
+Des sites pour s'inspirer : [ici](http://poopss.centerblog.net/rub--peistes--2.html), [ici](http://www.deviantart.com/).
 ####Thème graphique :  
 
 Pour les bâtiments : Les bâtiments défensifs (rempart, ...) sont en pierre grise et en bois et en terre, les bâtiments civils ont pour modèle les maison de Strasbourg comme [ça](http://letontonflingueur.centerblog.net/voir-photo?u=http://letontonflingueur.l.e.pic.centerblog.net/7zbhlp5a.jpg) ou [ça](http://www.francethisway.com/images/stories/strasbourg/strasbourg-petite-france-(2.jpg)) (url fausse, veuillez enlever la dernière parenthèse) ou [ça](http://images.toucharger.com/img/graphiques/photos/pays-villes/strasbourg-petite-france.74911.jpg), les bâtiment militaires on prend inspiration sur le puy du fou ([ça](http://www.newsparcs.com/article/00005341/src/IMG001.jpg), [ça ?](http://actualites.brithotel.fr/wp-content/uploads/2013/04/puy-du-fou.jpg), [ça](http://www.6-k.fr/media/06chevaliers__082290900_1725_18062012.jpg), [ça](http://www.ouest-france.fr/sites/default/files/styles/image-640x360/public/2013/09/27/un-cavalier-blesse-lors-dun-spectacle-au-puy-du-fou.jpg), [ça](http://www.carte-france.info/photos/images/maxi/grand,parc,du,puy,du,fou,en,vendee,85,.jpg)) et [ça](http://www.groupebriand.fr/media/le_puy_du_fou__005732400_1003_15032011.jpg) mais en plus... médiéval et détaillé, ou [ça](http://fr.academic.ru/pictures/frwiki/76/LaRochelle-CourHotelDeVille.jpg) et [ça](http://maurtimer.files.wordpress.com/2012/03/gare-de-la-rochelle89.jpg) (si ça ne casse pas le thème graphique imposé) pour les magiçiens.
@@ -115,4 +116,4 @@ Pour les bâtiments : Les bâtiments défensifs (rempart, ...) sont en pierre gr
 
 **Hallebardier :** homme en armure intégrale et muni d'hallebardes (hache à long manche (ici 2,20 pour un homme de 1,80, avec [ce manche](http://images-00.delcampe-static.net/img_large/auction/000/159/862/859_001.jpg)).
 
-**archer :** 
+**archer :** homme muni d'un arc, et d'un armure légère, comme [ça](http://poopss.centerblog.net/rub--peistes--2.html) ou [ça](http://fantasystock.deviantart.com/art/Grey-Knight-Aiming-Archer-2-39271627).
