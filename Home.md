@@ -7,8 +7,7 @@ Ceci est Projet de STR-gestion créé par :
 * Kailas  
 * Oxidire  
 * Fuzhyon  
-* Leemur  
-* Valkur  
+* Leemur    
 
 Moteurs utilisés :   
 * Graphique : OGRE  
