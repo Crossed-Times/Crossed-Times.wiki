@@ -4,6 +4,10 @@
 
 1) renommer la race et accepter les arachnides ? (oui).
 
+###L'histoire
+
+Les insectoïdes sont plus que des insectes, beaucoup plus. En effet, on trouve partout des insectes, quand aux Insectoïdes... Mieux vaut ne jamais en avoir croisé un. Les insectoïdes sont une version évolué d'insecte, dans leur monde, ce sont eux qui dominent. Pendant longtemps, ils ne furent rien d'autres qu'une espèces parmi tant d'autres. Ou plutôt... un ensemble d'espèce. Car ce n'est pas qu'une espèce, mais bien tout un ensemble, une bonne douzaine en fait. Mais tout ne s'est pas fait d'un claquement de doigt. Il fallu des millions d'années avant d'obtenir des changements majeurs. Puis des millénaires pour en venir à la domination. A ce niveau, les Insectoïdes, encore à l'état de nouvelles espèces dominantes, et sur certains secteurs, ils disparurent totalement. Les insectoïdes ne devinrent jamais réellement intelligents, cependant il se passa quelque chose, une période, un évènement, peut-être une simple évolution. Mais petit à petit les Insectoïdes cessèrent de s'abattre et redevinrent dominateur. (puis texte original à modifier :'().
+
 ###Les unités  
 
 Les unités des Insectoïdes se divisent en 4 catégories :  
