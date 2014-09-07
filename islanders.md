@@ -1,5 +1,9 @@
 [Les races](races)
 
+###L'histoire
+
+Lorsque la fiction devient réalité, nous sommes émerveillés, et pourtant la fiction amène souvent la réalité, dans une moindre mesure certes, mais l'important est là. Les Islanders en sont une preuve vivante, lorsque l'être humain imagine des méchas, les Islanders en construisent. Les îles volantes sont dans notre imagination depuis longtemps déjà, eux vivent dessus. (à finir.)
+
 ###Les unités  
 
 Elles sont divisées en X catégories :  
