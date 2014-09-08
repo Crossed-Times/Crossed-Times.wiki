@@ -1,5 +1,9 @@
 [Les races](races)
 
+###L'histoire
+
+Les religions possèdent toutes une histoire. Et les clercs sont des religieux dévoués... à 4 religions. Les clercs sont à la fois unis et scindés par leur foi. Uni, ils le sont face aux païens, aux athées. Uni, ils le sont par leur philosophie, la divinité d'abord. Uni, ils le sont par nécessité, car seuls, ils ne peuvent survivre à leurs voisins. Mais scindés par leur choix religieux, leur monde n'est pas toujours heureux. (à finir).
+
 ###Les unités  
 
 On en distingue X types :  
