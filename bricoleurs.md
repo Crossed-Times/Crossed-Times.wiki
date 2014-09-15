@@ -1,5 +1,9 @@
 [Les races](races)
 
+###L'histoire
+
+L'histoire des bricoleurs se scinde en deux grandes parties, car il existe deux sortes de bricoleurs, ceux qui copient des produits existants à bas prix, et ceux qui inventent de nouveaux produits. Or les Bricoleurs sont les deux sortes simultanément. En effet, lorsque les prix devinrent trop élevés, les produits (à finir).
+
 ###Les unités  
 
 Elles sont divisés en X catégories :  
