@@ -19,5 +19,5 @@ Les styles graphiques, inspiration :
 [ceci](http://i1-news.softpedia-static.com/images/news2/Blitzkrieg-3-RTS-Is-Getting-a-Linux-Release-468722-3.jpg)
 [ceci](http://unrealitymag.com/wp-content/uploads/2009/02/halo-wars3.jpg)
 [ceci](http://www.webupd8.org/2012/12/free-cross-platform-rts-game-0-ad-alpha.html)
-[ceci](http://doolwind.com/images/blog/lessismore/coh.jpg
+[ceci](http://doolwind.com/images/blog/lessismore/coh.jpg)
 [ceci](http://play0ad.com/wp-content/gallery/carousel/mauryan-structures.jpg)
