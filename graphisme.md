@@ -23,3 +23,20 @@ des couleurs pas trop vives
 * [ceci](http://www.webupd8.org/2012/12/free-cross-platform-rts-game-0-ad-alpha.html) potentiel style clerc
 * [ceci](http://doolwind.com/images/blog/lessismore/coh.jpg)
 * [ceci](http://play0ad.com/wp-content/gallery/carousel/mauryan-structures.jpg)
+* [ceci](http://cdn-static.gamekult.com/gamekult-com/images/photos/00/01/20/19/ME0001201982_2.jpg)
+* [ceci](http://www.dlgamer.fr/images/prods/providers3_647989_screenshot2.jpg) potentiel thème maison médiévales
+* [ceci](http://s.pro-gmedia.com/videogamer/media/images/pc/company_of_heroes_2/screens/company_of_heroes_2_20.jpg) le camion dans l'eau, pour les passage à gué
+* [ceci](http://www.instant-gaming.com/images/products/765/screenshot/765-1.jpg)
+* [ceci](http://jolstatic.fr/www/captures/1713/9/45509.jpg)
+* [ceci](http://cdn-static.gamekult.com/gamekult-com/images/photos/30/50/23/06/stronghold-crusader-ii-screenshot-ME3050230629_2.jpg)
+* [ceci](http://static.pcinpact.com/images/bd/news/133600.jpeg) animation des unités alliées
+* [ceci](http://cdn-static.gamekult.com/gamekult-com/images/photos/00/00/32/56/ME0000325626_2.jpg)
+* [ceci](http://www.journaldugamer.com/files/2013/04/1_13555199831.jpg)
+* [ceci](http://www.instant-gaming.com/images/products/765/screenshot/765-4.jpg)
+* [ceci](http://img.clubic.com/08044444-photo-cossacks-3.jpg)
+* [ceci](http://www.les-rpg.com/wp-content/uploads/2015/05/tribal-wars-2-jeu-de-strategie-en-temps-reel-gratuit.jpg)
+* [ceci](http://www.gameosphere.fr/img_Articles/1016/1-1Ruse1.jpg) pré-visualisation des tirs de catapultes ?
+* [ceci](http://image.jeuxvideo.com/images/pc/r/-/r-u-s-e-pc-020.jpg)
+* [ceci](http://doc.ubuntu-fr.org/lib/exe/fetch.php?tok=10b0a8&media=http%3A%2F%2Fwww.wildfiregames.com%2F0ad%2Fimages%2Fnews_images%2FAlpha-8-PersianBuildings.jpg)
+* [ceci](http://media.xboxlive.fr/galeries/3037/002.jpg)
+* [ceci](http://wiki.totalwar.com/images/8/80/Rome.jpg)
