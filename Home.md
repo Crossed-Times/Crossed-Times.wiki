@@ -9,12 +9,10 @@ Ceci est Projet de STR-gestion créé par :
 * Fuzhyon  
 * Leemur    
 
-Moteurs utilisés : 
-* Unity3D ?  
-* Graphique : OGRE  
+Moteurs utilisés :  
 * UE4
-* Gui : CEGUI  
-* Son : Fmod  
+* Gui : CEGUI  ?
+* Son : Fmod  ?
 
 logiciels utilisés : 
 * blender ;  
